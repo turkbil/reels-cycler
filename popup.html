@@ -159,7 +159,7 @@
       <label for="enabled"><strong data-i18n="active">Aktif</strong></label>
       <input type="checkbox" id="enabled">
     </div>
-    <div class="hint" data-i18n="activeHint">Açıkken: video bittiğinde sıradaki AÇIK sekmeye geçer. Yeni sekme açmaz.</div>
+    <div class="hint" data-i18n="activeHint">Açıkken: izlediğin sitede video bitince otomatik bir sonraki reel/short açılır (her sitenin kendi native özelliği aktif olur).</div>
   </div>
 
   <div class="card">
@@ -172,18 +172,10 @@
 
   <div class="card">
     <div class="row">
-      <label for="autoOpenTabs" data-i18n="openTabsLabel">Site sekmesi yoksa benim için aç</label>
-      <input type="checkbox" id="autoOpenTabs">
-    </div>
-    <div class="hint" data-i18n="openTabsHint">Varsayılan KAPALI. TikTok veya Insta sekmesi açık değilse sıra ona geldiğinde otomatik açar. Açmazsan o site atlanır.</div>
-  </div>
-
-  <div class="card">
-    <div class="row">
       <label for="safetyTimeoutSec" data-i18n="timeoutLabel">En fazla bekleme süresi (saniye)</label>
       <input type="number" id="safetyTimeoutSec" min="60" max="1800" step="30">
     </div>
-    <div class="hint" data-i18n="timeoutHint">Sayfada video bulunamazsa veya takılırsa, bu süre dolunca sıradaki açık sekmeye geçer.</div>
+    <div class="hint" data-i18n="timeoutHint">"Şimdi geç" sonrası açılan sayfa cevapsızsa, bu süre dolunca sıradaki açık sekmeye geçer.</div>
   </div>
 
   <div class="card sites">

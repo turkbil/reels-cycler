@@ -1,20 +1,50 @@
 {
-  "extName": { "message": "Reels & Shorts 自動切替" },
-  "extDescription": { "message": "動画が終わると TikTok、YouTube Shorts、Instagram Reels、Facebook、X 間で自動切替。小さなフローティングウィンドウで視聴。" },
-  "title": { "message": "Reels & Shorts 自動切替" },
-  "active": { "message": "有効" },
-  "activeHint": { "message": "オンの時：動画が終わると自動的に次のサイトへ切り替えます。" },
-  "pipLabel": { "message": "Chromeから離れたら自動でミニウィンドウ" },
-  "pipHint": { "message": "他のアプリに切り替えた時だけ、動画が角のミニウィンドウに移ります。視聴中は邪魔しません。手動で開くには赤いボタンか動画上のアイコンを押してください。" },
-  "openTabsLabel": { "message": "タブがなければ開く" },
-  "openTabsHint": { "message": "TikTok や Instagram のタブが開いていない場合、順番が来たら自動で開きます。" },
-  "timeoutLabel": { "message": "最大待機時間 (秒)" },
-  "timeoutHint": { "message": "動画が見つからない、または停止した場合、この時間後に強制切替します。" },
-  "sitesLabel": { "message": "どのサイトを含めますか?" },
-  "cycleNow": { "message": "今すぐ切替 →" },
-  "manualPip": { "message": "今すぐミニウィンドウを開く" },
-  "saved": { "message": "保存しました ✓" },
-  "jumped": { "message": "切り替えました →" },
-  "pipOpened": { "message": "ミニウィンドウを開きました ✓" },
-  "pipFailed": { "message": "開けません — まず動画を一度クリック" }
+  "extName": {
+    "message": "Reels & Shorts 自動切替"
+  },
+  "extDescription": {
+    "message": "動画が終わると TikTok、YouTube Shorts、Instagram Reels、Facebook、X 間で自動切替。小さなフローティングウィンドウで視聴。"
+  },
+  "title": {
+    "message": "Reels & Shorts 自動切替"
+  },
+  "active": {
+    "message": "有効"
+  },
+  "activeHint": {
+    "message": "オンの時：動画が終わると自動的に次のサイトへ切り替えます。"
+  },
+  "pipLabel": {
+    "message": "Chromeから離れたら自動でミニウィンドウ"
+  },
+  "pipHint": {
+    "message": "他のアプリに切り替えた時だけ、動画が角のミニウィンドウに移ります。視聴中は邪魔しません。手動で開くには赤いボタンか動画上のアイコンを押してください。"
+  },
+  "timeoutLabel": {
+    "message": "最大待機時間 (秒)"
+  },
+  "timeoutHint": {
+    "message": "動画が見つからない、または停止した場合、この時間後に強制切替します。"
+  },
+  "sitesLabel": {
+    "message": "どのサイトを含めますか?"
+  },
+  "cycleNow": {
+    "message": "今すぐ切替 →"
+  },
+  "manualPip": {
+    "message": "今すぐミニウィンドウを開く"
+  },
+  "saved": {
+    "message": "保存しました ✓"
+  },
+  "jumped": {
+    "message": "切り替えました →"
+  },
+  "pipOpened": {
+    "message": "ミニウィンドウを開きました ✓"
+  },
+  "pipFailed": {
+    "message": "開けません — まず動画を一度クリック"
+  }
 }

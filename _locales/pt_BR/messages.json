@@ -1,20 +1,50 @@
 {
-  "extName": { "message": "Ciclo Automático Reels & Shorts" },
-  "extDescription": { "message": "Alterna automaticamente entre TikTok, YouTube Shorts, Instagram Reels, Facebook e X quando o vídeo termina. Assista em uma mini-janela flutuante." },
-  "title": { "message": "Ciclo Automático Reels & Shorts" },
-  "active": { "message": "Ativo" },
-  "activeHint": { "message": "Quando ativo: muda automaticamente para o próximo site ao terminar o vídeo." },
-  "pipLabel": { "message": "Mini-janela auto ao sair do Chrome" },
-  "pipHint": { "message": "Só quando você troca para outro app, o vídeo vai para uma mini-janela no canto. Não aparece enquanto você está assistindo. Para abrir manualmente: botão vermelho ou ícone sobre o vídeo." },
-  "openTabsLabel": { "message": "Abrir aba se não existir" },
-  "openTabsHint": { "message": "Se TikTok ou Instagram não estiver aberto, a extensão abre a aba quando chegar a vez." },
-  "timeoutLabel": { "message": "Tempo máximo de espera (segundos)" },
-  "timeoutHint": { "message": "Se nenhum vídeo for encontrado ou travar, força a mudança após este tempo." },
-  "sitesLabel": { "message": "Quais sites incluir?" },
-  "cycleNow": { "message": "Mudar agora →" },
-  "manualPip": { "message": "Abrir mini-janela agora" },
-  "saved": { "message": "Salvo ✓" },
-  "jumped": { "message": "Mudado →" },
-  "pipOpened": { "message": "Mini-janela aberta ✓" },
-  "pipFailed": { "message": "Não foi possível — clique no vídeo uma vez" }
+  "extName": {
+    "message": "Ciclo Automático Reels & Shorts"
+  },
+  "extDescription": {
+    "message": "Alterna automaticamente entre TikTok, YouTube Shorts, Instagram Reels, Facebook e X quando o vídeo termina. Assista em uma mini-janela flutuante."
+  },
+  "title": {
+    "message": "Ciclo Automático Reels & Shorts"
+  },
+  "active": {
+    "message": "Ativo"
+  },
+  "activeHint": {
+    "message": "Quando ativo: muda automaticamente para o próximo site ao terminar o vídeo."
+  },
+  "pipLabel": {
+    "message": "Mini-janela auto ao sair do Chrome"
+  },
+  "pipHint": {
+    "message": "Só quando você troca para outro app, o vídeo vai para uma mini-janela no canto. Não aparece enquanto você está assistindo. Para abrir manualmente: botão vermelho ou ícone sobre o vídeo."
+  },
+  "timeoutLabel": {
+    "message": "Tempo máximo de espera (segundos)"
+  },
+  "timeoutHint": {
+    "message": "Se nenhum vídeo for encontrado ou travar, força a mudança após este tempo."
+  },
+  "sitesLabel": {
+    "message": "Quais sites incluir?"
+  },
+  "cycleNow": {
+    "message": "Mudar agora →"
+  },
+  "manualPip": {
+    "message": "Abrir mini-janela agora"
+  },
+  "saved": {
+    "message": "Salvo ✓"
+  },
+  "jumped": {
+    "message": "Mudado →"
+  },
+  "pipOpened": {
+    "message": "Mini-janela aberta ✓"
+  },
+  "pipFailed": {
+    "message": "Não foi possível — clique no vídeo uma vez"
+  }
 }

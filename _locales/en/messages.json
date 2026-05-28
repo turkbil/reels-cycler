@@ -1,20 +1,50 @@
 {
-  "extName": { "message": "Auto Reels & Shorts Cycler" },
-  "extDescription": { "message": "Auto-switches between TikTok, YouTube Shorts, Instagram Reels, Facebook and X when a video ends. Watch in a small floating window on any screen." },
-  "title": { "message": "Auto Reels & Shorts Cycler" },
-  "active": { "message": "Active" },
-  "activeHint": { "message": "When on: automatically switches to the next site when a video ends." },
-  "pipLabel": { "message": "Auto mini-window when leaving Chrome" },
-  "pipHint": { "message": "Only when you switch to another app, the video moves to a small corner window. Won't pop up while you're actively watching. To open it manually, press the red button below or the icon on the video." },
-  "openTabsLabel": { "message": "Open a tab if it's missing" },
-  "openTabsHint": { "message": "If TikTok or Instagram isn't open, the extension opens the tab when its turn comes." },
-  "timeoutLabel": { "message": "Max wait time (seconds)" },
-  "timeoutHint": { "message": "If no video is found or playback stalls, force-switch to the next site after this time." },
-  "sitesLabel": { "message": "Which sites to include?" },
-  "cycleNow": { "message": "Switch now →" },
-  "manualPip": { "message": "Open mini-window now" },
-  "saved": { "message": "Saved ✓" },
-  "jumped": { "message": "Switched →" },
-  "pipOpened": { "message": "Mini-window opened ✓" },
-  "pipFailed": { "message": "Couldn't open — click the video once on the page first" }
+  "extName": {
+    "message": "Auto Reels & Shorts Cycler"
+  },
+  "extDescription": {
+    "message": "Auto-switches between TikTok, YouTube Shorts, Instagram Reels, Facebook and X when a video ends. Watch in a small floating window on any screen."
+  },
+  "title": {
+    "message": "Auto Reels & Shorts Cycler"
+  },
+  "active": {
+    "message": "Active"
+  },
+  "activeHint": {
+    "message": "When on: when a video ends on the site you're watching, the next reel/short opens automatically (uses each site's native autoplay-next)."
+  },
+  "pipLabel": {
+    "message": "Auto mini-window when leaving Chrome"
+  },
+  "pipHint": {
+    "message": "Only when you switch to another app, the video moves to a small corner window. Won't pop up while you're actively watching. To open it manually, press the red button below or the icon on the video."
+  },
+  "timeoutLabel": {
+    "message": "Max wait time (seconds)"
+  },
+  "timeoutHint": {
+    "message": "If no video is found or playback stalls, force-switch to the next site after this time."
+  },
+  "sitesLabel": {
+    "message": "Which sites to include?"
+  },
+  "cycleNow": {
+    "message": "Switch now →"
+  },
+  "manualPip": {
+    "message": "Open mini-window now"
+  },
+  "saved": {
+    "message": "Saved ✓"
+  },
+  "jumped": {
+    "message": "Switched →"
+  },
+  "pipOpened": {
+    "message": "Mini-window opened ✓"
+  },
+  "pipFailed": {
+    "message": "Couldn't open — click the video once on the page first"
+  }
 }

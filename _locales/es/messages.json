@@ -1,20 +1,50 @@
 {
-  "extName": { "message": "Ciclo Auto Reels & Shorts" },
-  "extDescription": { "message": "Cambia automáticamente entre TikTok, YouTube Shorts, Instagram Reels, Facebook y X cuando termina un video. Mira en una pequeña ventana flotante." },
-  "title": { "message": "Ciclo Auto Reels & Shorts" },
-  "active": { "message": "Activo" },
-  "activeHint": { "message": "Cuando está activo: cambia automáticamente al siguiente sitio al terminar el video." },
-  "pipLabel": { "message": "Mini-ventana auto al salir de Chrome" },
-  "pipHint": { "message": "Solo cuando cambias a otra app, el video pasa a una mini-ventana en la esquina. No salta mientras ves activamente. Para abrir manualmente, usa el botón rojo o el icono sobre el video." },
-  "openTabsLabel": { "message": "Abrir pestaña si no existe" },
-  "openTabsHint": { "message": "Si TikTok o Instagram no está abierto, la extensión abre la pestaña cuando le toque el turno." },
-  "timeoutLabel": { "message": "Tiempo máximo de espera (segundos)" },
-  "timeoutHint": { "message": "Si no se encuentra video o se atasca, cambia al siguiente sitio tras este tiempo." },
-  "sitesLabel": { "message": "¿Qué sitios incluir?" },
-  "cycleNow": { "message": "Cambiar ahora →" },
-  "manualPip": { "message": "Abrir mini-ventana ahora" },
-  "saved": { "message": "Guardado ✓" },
-  "jumped": { "message": "Cambiado →" },
-  "pipOpened": { "message": "Mini-ventana abierta ✓" },
-  "pipFailed": { "message": "No se pudo abrir — haz clic en el video una vez" }
+  "extName": {
+    "message": "Ciclo Auto Reels & Shorts"
+  },
+  "extDescription": {
+    "message": "Cambia automáticamente entre TikTok, YouTube Shorts, Instagram Reels, Facebook y X cuando termina un video. Mira en una pequeña ventana flotante."
+  },
+  "title": {
+    "message": "Ciclo Auto Reels & Shorts"
+  },
+  "active": {
+    "message": "Activo"
+  },
+  "activeHint": {
+    "message": "Cuando está activo: cambia automáticamente al siguiente sitio al terminar el video."
+  },
+  "pipLabel": {
+    "message": "Mini-ventana auto al salir de Chrome"
+  },
+  "pipHint": {
+    "message": "Solo cuando cambias a otra app, el video pasa a una mini-ventana en la esquina. No salta mientras ves activamente. Para abrir manualmente, usa el botón rojo o el icono sobre el video."
+  },
+  "timeoutLabel": {
+    "message": "Tiempo máximo de espera (segundos)"
+  },
+  "timeoutHint": {
+    "message": "Si no se encuentra video o se atasca, cambia al siguiente sitio tras este tiempo."
+  },
+  "sitesLabel": {
+    "message": "¿Qué sitios incluir?"
+  },
+  "cycleNow": {
+    "message": "Cambiar ahora →"
+  },
+  "manualPip": {
+    "message": "Abrir mini-ventana ahora"
+  },
+  "saved": {
+    "message": "Guardado ✓"
+  },
+  "jumped": {
+    "message": "Cambiado →"
+  },
+  "pipOpened": {
+    "message": "Mini-ventana abierta ✓"
+  },
+  "pipFailed": {
+    "message": "No se pudo abrir — haz clic en el video una vez"
+  }
 }

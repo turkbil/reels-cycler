@@ -11,7 +11,6 @@ const ALL_SITES = ['YouTube', 'TikTok', 'Instagram', 'Facebook', 'X'];
 const DEFAULTS = {
   enabled: true,
   autoPip: true,
-  autoOpenTabs: true,
   safetyTimeoutSec: 180,
   sites: ALL_SITES.map(n => ({ name: n, url: SITE_URLS[n] }))
 };
@@ -37,7 +36,6 @@ async function load() {
   const s = await chrome.storage.sync.get(DEFAULTS);
   $('enabled').checked = !!s.enabled;
   $('autoPip').checked = !!s.autoPip;
-  $('autoOpenTabs').checked = !!s.autoOpenTabs;
   $('safetyTimeoutSec').value = s.safetyTimeoutSec;
   const active = new Set((s.sites || []).map(x => x.name));
   document.querySelectorAll('[data-site]').forEach(cb => {
@@ -48,13 +46,12 @@ async function load() {
 async function save() {
   const enabled = $('enabled').checked;
   const autoPip = $('autoPip').checked;
-  const autoOpenTabs = $('autoOpenTabs').checked;
   const safetyTimeoutSec = Math.max(60, Number($('safetyTimeoutSec').value) || 180);
   const sites = [];
   document.querySelectorAll('[data-site]').forEach(cb => {
     if (cb.checked) sites.push({ name: cb.dataset.site, url: SITE_URLS[cb.dataset.site] });
   });
-  await chrome.storage.sync.set({ enabled, autoPip, autoOpenTabs, safetyTimeoutSec, sites });
+  await chrome.storage.sync.set({ enabled, autoPip, safetyTimeoutSec, sites });
   chrome.runtime.sendMessage({ type: 'restart' }, () => flash(chrome.i18n.getMessage('saved')));
 }
 

@@ -22,7 +22,8 @@ const ALL_SITES = ['YouTube', 'TikTok', 'Instagram', 'Facebook', 'X'].map(n => (
 const DEFAULTS = {
   enabled: true,
   autoPip: true,
-  autoOpenTabs: false,
+  // autoOpenTabs kaldırıldı (kafa karıştırıcıydı).
+  // Davranış sabit: "Şimdi geç" basıldığında, açık olmayan siteler atlanır.
   safetyTimeoutSec: 180,
   sites: ALL_SITES,
   currentIndex: 0
@@ -157,7 +158,7 @@ async function cycleNext(reason = 'manual') {
   let foundIdx = -1;
   for (let i = 1; i <= s.sites.length; i++) {
     const idx = (baseIdx + i) % s.sites.length;
-    const tab = await ensureTabForSite(s.sites[idx], s.autoOpenTabs);
+    const tab = await ensureTabForSite(s.sites[idx], false);
     if (tab) { foundTab = tab; foundIdx = idx; break; }
   }
 
