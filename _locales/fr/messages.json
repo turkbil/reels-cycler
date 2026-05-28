@@ -1,0 +1,20 @@
+{
+  "extName": { "message": "Cycle Auto Reels & Shorts" },
+  "extDescription": { "message": "Bascule automatiquement entre TikTok, YouTube Shorts, Instagram Reels, Facebook et X à la fin d'une vidéo. Regarde dans une mini-fenêtre flottante." },
+  "title": { "message": "Cycle Auto Reels & Shorts" },
+  "active": { "message": "Actif" },
+  "activeHint": { "message": "Quand activé : passe automatiquement au site suivant à la fin d'une vidéo." },
+  "pipLabel": { "message": "Mini-fenêtre auto en quittant Chrome" },
+  "pipHint": { "message": "Uniquement quand tu passes à une autre app, la vidéo se déplace dans une mini-fenêtre. N'apparaît pas pendant le visionnage actif. Pour ouvrir manuellement, utilise le bouton rouge ou l'icône sur la vidéo." },
+  "openTabsLabel": { "message": "Ouvrir l'onglet s'il manque" },
+  "openTabsHint": { "message": "Si TikTok ou Instagram n'est pas ouvert, l'extension ouvre l'onglet quand c'est son tour." },
+  "timeoutLabel": { "message": "Temps d'attente max (secondes)" },
+  "timeoutHint": { "message": "Si aucune vidéo n'est trouvée ou en cas de blocage, force le passage après ce délai." },
+  "sitesLabel": { "message": "Quels sites inclure ?" },
+  "cycleNow": { "message": "Passer maintenant →" },
+  "manualPip": { "message": "Ouvrir la mini-fenêtre" },
+  "saved": { "message": "Enregistré ✓" },
+  "jumped": { "message": "Changé →" },
+  "pipOpened": { "message": "Mini-fenêtre ouverte ✓" },
+  "pipFailed": { "message": "Impossible — clique d'abord sur la vidéo une fois" }
+}

@@ -1,0 +1,20 @@
+{
+  "extName": { "message": "Auto-Wechsel: Reels & Shorts" },
+  "extDescription": { "message": "Wechselt automatisch zwischen TikTok, YouTube Shorts, Instagram Reels, Facebook und X, wenn ein Video endet. Schauen in einem kleinen schwebenden Fenster." },
+  "title": { "message": "Auto-Wechsel: Reels & Shorts" },
+  "active": { "message": "Aktiv" },
+  "activeHint": { "message": "Wenn aktiv: wechselt automatisch zur nächsten Seite, wenn ein Video endet." },
+  "pipLabel": { "message": "Auto-Mini-Fenster beim Verlassen von Chrome" },
+  "pipHint": { "message": "Nur wenn du zu einer anderen App wechselst, geht das Video in ein kleines Eckfenster. Springt nicht auf während du aktiv schaust. Manuell: roter Button unten oder Symbol auf dem Video." },
+  "openTabsLabel": { "message": "Tab öffnen wenn fehlt" },
+  "openTabsHint": { "message": "Wenn TikTok oder Instagram nicht offen ist, öffnet die Erweiterung den Tab, wenn die Reihe kommt." },
+  "timeoutLabel": { "message": "Max. Wartezeit (Sekunden)" },
+  "timeoutHint": { "message": "Wenn kein Video gefunden wird oder es stockt, wird nach dieser Zeit erzwungen gewechselt." },
+  "sitesLabel": { "message": "Welche Sites einbeziehen?" },
+  "cycleNow": { "message": "Jetzt wechseln →" },
+  "manualPip": { "message": "Mini-Fenster jetzt öffnen" },
+  "saved": { "message": "Gespeichert ✓" },
+  "jumped": { "message": "Gewechselt →" },
+  "pipOpened": { "message": "Mini-Fenster geöffnet ✓" },
+  "pipFailed": { "message": "Konnte nicht geöffnet werden — klicke zuerst das Video an" }
+}

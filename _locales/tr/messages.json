@@ -1,0 +1,20 @@
+{
+  "extName": { "message": "Reels & Shorts Otomatik Geçişi" },
+  "extDescription": { "message": "TikTok, YouTube Shorts, Instagram Reels, Facebook ve X arasında video bitince otomatik geçer. Köşede mini pencerede izleme imkânı." },
+  "title": { "message": "Reels & Shorts Otomatik Geçişi" },
+  "active": { "message": "Aktif" },
+  "activeHint": { "message": "Açık olduğunda: video bittiğinde otomatik olarak sıradaki siteye geçer." },
+  "pipLabel": { "message": "Chrome'dan çıkınca otomatik mini pencere" },
+  "pipHint": { "message": "Sadece Chrome'dan başka uygulamaya geçtiğinde video köşede mini pencere olur. Aktif izlerken bozulmaz. Anında açmak için aşağıdaki kırmızı butona bas ya da videonun sağ üst köşesindeki simgeye tıkla." },
+  "openTabsLabel": { "message": "Site sekmesi yoksa benim için aç" },
+  "openTabsHint": { "message": "TikTok veya Instagram sekmesi açık değilse, sıra ona geldiğinde sekmeyi otomatik açar." },
+  "timeoutLabel": { "message": "En fazla bekleme süresi (saniye)" },
+  "timeoutHint": { "message": "Sayfada video bulunamazsa veya video takılırsa, bu süre dolunca sıradaki siteye zorla geçer." },
+  "sitesLabel": { "message": "Hangi siteler döngüde olsun?" },
+  "cycleNow": { "message": "Şimdi geç →" },
+  "manualPip": { "message": "Mini pencereyi şimdi aç" },
+  "saved": { "message": "Kaydedildi ✓" },
+  "jumped": { "message": "Geçildi →" },
+  "pipOpened": { "message": "Mini pencere açıldı ✓" },
+  "pipFailed": { "message": "Mini pencere açılamadı — siteye girip videoya bir kez tıkla" }
+}

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: #d2d2d7;
+      --input-bg: #ffffff;
+      --primary: #0a84ff;
+      --primary-hover: #006fe0;
+      --accent: #ff375f;
+      --accent-hover: #e0264c;
+      --shadow: 0 1px 2px rgba(0,0,0,0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1c1c1e;
+        --card: #2c2c2e;
+        --text: #f5f5f7;
+        --muted: #9e9ea3;
+        --border: #3a3a3c;
+        --input-bg: #1c1c1e;
+        --shadow: 0 1px 2px rgba(0,0,0,0.4);
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
+      width: 320px;
+      padding: 14px;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    h1 {
+      font-size: 15px;
+      margin: 0 0 12px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      box-shadow: var(--shadow);
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 2px 0;
+    }
+
+    label {
+      font-size: 13px;
+      color: var(--text);
+      flex: 1;
+    }
+
+    label strong { font-weight: 600; }
+
+    input[type=number] {
+      width: 70px;
+      padding: 4px 6px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      text-align: right;
+      font-size: 12px;
+      background: var(--input-bg);
+      color: var(--text);
+      font-family: inherit;
+    }
+
+    input[type=number]:focus { outline: none; border-color: var(--primary); }
+
+    input[type=checkbox] {
+      accent-color: var(--primary);
+      width: 18px;
+      height: 18px;
+      margin: 0;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .hint {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 6px;
+      line-height: 1.4;
+    }
+
+    .sites label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 5px 0;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .button-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    button {
+      flex: 1;
+      padding: 10px;
+      font-size: 13px;
+      cursor: pointer;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-weight: 600;
+      font-family: inherit;
+    }
+
+    .btn-primary { background: var(--primary); }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-accent { background: var(--accent); }
+    .btn-accent:hover { background: var(--accent-hover); }
+
+    .status {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 8px;
+      text-align: center;
+      min-height: 14px;
+    }
+
+    .section-title {
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <h1 data-i18n="title">Reels & Shorts Otomatik Geçişi</h1>
+
+  <div class="card">
+    <div class="row">
+      <label for="enabled"><strong data-i18n="active">Aktif</strong></label>
+      <input type="checkbox" id="enabled">
+    </div>
+    <div class="hint" data-i18n="activeHint">Açıkken: video bittiğinde sıradaki AÇIK sekmeye geçer. Yeni sekme açmaz.</div>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <label for="autoPip" data-i18n="pipLabel">Chrome'dan çıkınca otomatik mini pencere</label>
+      <input type="checkbox" id="autoPip">
+    </div>
+    <div class="hint" data-i18n="pipHint">Sadece Chrome'dan başka uygulamaya geçince mini pencere açılır. Aktif izlerken bozulmaz. Anında açmak için aşağıdaki kırmızı butona ya da videonun köşesindeki ikona bas.</div>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <label for="autoOpenTabs" data-i18n="openTabsLabel">Site sekmesi yoksa benim için aç</label>
+      <input type="checkbox" id="autoOpenTabs">
+    </div>
+    <div class="hint" data-i18n="openTabsHint">Varsayılan KAPALI. TikTok veya Insta sekmesi açık değilse sıra ona geldiğinde otomatik açar. Açmazsan o site atlanır.</div>
+  </div>
+
+  <div class="card">
+    <div class="row">
+      <label for="safetyTimeoutSec" data-i18n="timeoutLabel">En fazla bekleme süresi (saniye)</label>
+      <input type="number" id="safetyTimeoutSec" min="60" max="1800" step="30">
+    </div>
+    <div class="hint" data-i18n="timeoutHint">Sayfada video bulunamazsa veya takılırsa, bu süre dolunca sıradaki açık sekmeye geçer.</div>
+  </div>
+
+  <div class="card sites">
+    <div class="section-title" data-i18n="sitesLabel">Hangi siteler döngüde olsun?</div>
+    <label><input type="checkbox" data-site="YouTube"> YouTube Shorts</label>
+    <label><input type="checkbox" data-site="TikTok"> TikTok</label>
+    <label><input type="checkbox" data-site="Instagram"> Instagram Reels</label>
+    <label><input type="checkbox" data-site="Facebook"> Facebook</label>
+    <label><input type="checkbox" data-site="X"> X (Twitter)</label>
+  </div>
+
+  <div class="button-row">
+    <button id="cycleNow" class="btn-primary" data-i18n="cycleNow">Şimdi geç →</button>
+    <button id="manualPip" class="btn-accent" data-i18n="manualPip">Mini pencereyi aç</button>
+  </div>
+  <div class="status" id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

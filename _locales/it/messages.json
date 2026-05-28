@@ -1,0 +1,20 @@
+{
+  "extName": { "message": "Ciclo Automatico Reels & Shorts" },
+  "extDescription": { "message": "Passa automaticamente tra TikTok, YouTube Shorts, Instagram Reels, Facebook e X quando un video finisce. Guarda in una mini-finestra fluttuante." },
+  "title": { "message": "Ciclo Automatico Reels & Shorts" },
+  "active": { "message": "Attivo" },
+  "activeHint": { "message": "Quando attivo: passa automaticamente al sito successivo alla fine del video." },
+  "pipLabel": { "message": "Mini-finestra auto uscendo da Chrome" },
+  "pipHint": { "message": "Solo quando passi a un'altra app, il video va in una mini-finestra ad angolo. Non appare mentre stai guardando. Per aprire manualmente: bottone rosso o icona sul video." },
+  "openTabsLabel": { "message": "Apri scheda se manca" },
+  "openTabsHint": { "message": "Se TikTok o Instagram non è aperto, l'estensione apre la scheda quando arriva il suo turno." },
+  "timeoutLabel": { "message": "Attesa massima (secondi)" },
+  "timeoutHint": { "message": "Se nessun video viene trovato o si blocca, passa al sito successivo dopo questo tempo." },
+  "sitesLabel": { "message": "Quali siti includere?" },
+  "cycleNow": { "message": "Passa ora →" },
+  "manualPip": { "message": "Apri mini-finestra ora" },
+  "saved": { "message": "Salvato ✓" },
+  "jumped": { "message": "Passato →" },
+  "pipOpened": { "message": "Mini-finestra aperta ✓" },
+  "pipFailed": { "message": "Impossibile aprire — clicca prima il video una volta" }
+}
